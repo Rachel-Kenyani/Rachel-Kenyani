@@ -30,7 +30,6 @@
 <br />
 
 ## What I'm Currently Building
-- **🚧 ArithmeTick:** Human-first EdTech platform bridging digital math with offline, physical co-play.
 - **🚧 Quiz Night:** AI-driven multi-user trivia experience built with real-time state synchronization.
 - **🚧 Visitor Management System:** Visitor booking and check-in platform that shows a school who is on campus, who they're seeing, and when they leave.
 
